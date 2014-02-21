@@ -1,0 +1,1 @@
+Welcome to the anki-sync-server wiki!
