@@ -51,6 +51,7 @@ Finds a set of notes
 array of objects, each representing a note.
 
 ### latest_notes
+TODO Description
 #### Request:
 ##### Optional parameters:
 - `updated_since`(date)
@@ -60,6 +61,7 @@ array of objects, each representing a note.
 TODO
 
 ### add_note
+TODO Description
 #### Request:
 ##### Required parameters:
 - `model` (string)
@@ -70,13 +72,27 @@ TODO
 None
 
 ### list_tags
-TODO
+### list_models
+Returns a list of all models in a collection
+#### Request
+No parameters.
+#### Response
+array of objects, each representing a model
 
 ### list_decks
-TODO
+Returns a list of all decks in the collection.
+#### Request
+No parameters.
+#### Response
+array of objects, each representing a deck
 
 ### select_deck
-TODO
+Switches to a deck specified by the given ID number or name.
+#### Request
+##### Required parameters:
+- `deck` (string or number)
+#### Response
+None
 
 ### create_dynamic_deck
 TODO
