@@ -27,24 +27,28 @@ Replace [NAME] with the collection name and [METHOD] with a paricular method on 
 ## Collections
 ### list_models
 Returns a list of all models in a collection
+#### Request
+No parameters.
 #### Response
-TODO
+array of objects, each representing a model
 
 ### find_model_by_name
-Returns a list of models that match the given name
+Returns a model that matches the given name
 #### Request:
 ##### Required parameters:
 - `model` (string)
 #### Response
-TODO
+object, representing a model. If no model is found with the given name, an empty response will be sent.
 
 ### find_notes
+Finds a set of notes
+* [Anki source code for findNotes here](https://github.com/dae/anki/blob/master/anki/find.py#L53)
 #### Request:
 ##### Optional parameters:
-- `query` (string)
+- `query` (string) (omitting this will return an empty array)
 - `preload` (boolean)
 #### Response
-TODO
+array of objects, each representing a note.
 
 ### latest_notes
 #### Request:
