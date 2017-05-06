@@ -25,64 +25,139 @@ Replace [NAME] with the collection name and [METHOD] with a paricular method on 
 ... will call the CollectionHandler.latest_notes() method in the rest_app.py file I linked above.
 
 ## Collections
-
-TODO: document all the methods on the CollectionHandler
-
 ### list_models
+TODO
+
 ### find_model_by_name
+#### Request:
+##### Required parameters:
+- `model` (string)
+#### Response
+TODO
+
 ### find_notes
+#### Request:
+##### Optional parameters:
+- `query` (string)
+- `preload` (boolean)
+#### Response
+TODO
+
 ### latest_notes
+#### Request:
+##### Optional parameters:
+- `updated_since`(date)
+- `limit` (integer)
+- `preload` (boolean)
+#### Response
+TODO
+
 ### add_note
+#### Request:
+##### Required parameters:
+- `model` (string)
+##### Optional parameters:
+- `fields` (object)
+- `tags` (string)
+#### Response
+None
+
 ### list_tags
+TODO
+
 ### list_decks
+TODO
+
 ### select_deck
+TODO
+
 ### create_dynamic_deck
+TODO
+
 ### empty_dynamic_deck
+TODO
+
 ### find_cards
+TODO
+
 ### latest_cards
+TODO
+
 ### reset_scheduler
+TODO
+
 ### extend_scheduler_limits
+TODO
+
 ### next_card
+TODO
+
 ### answer_card
+TODO
+
 ### suspend_cards
+TODO
+
 ### unsuspend_cards
+TODO
+
 ### cards_recent_ease
+TODO
+
 ### latest_revlog
+TODO
+
 ### stats_report
+TODO
+
 ### set_language
+TODO
 
 ## Models
-
-TODO: document all the methods on the ModelHandler
-
 ### field_names
+TODO
 
 ## Notes
-
-TODO: document all the methods on the NoteHandler
-
 ### index
-### update
-### delete
-### add_tags
-### remove_tags
+TODO
 
+### update
+TODO
+
+### delete
+TODO
+
+### add_tags
+TODO
+
+### remove_tags
+TODO
 
 ## Decks
-
-TODO: document all the methods on the DeckHandler
-
 ### index
+TODO
+
 ### next_card
+TODO
+
 ### get_conf
+TODO
+
 ### set_update_conf
+TODO
 
 ## Cards
-
-TODO: document all the methods on the CardHandler
-
 ### index
+TODO
+
 ### add_tags
+TODO
+
 ### remove_tags
+TODO
+
 ### stats_report
+TODO
+
 ### latest_revlog
+TODO
