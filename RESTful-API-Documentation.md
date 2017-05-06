@@ -28,66 +28,61 @@ Replace [NAME] with the collection name and [METHOD] with a paricular method on 
 
 TODO: document all the methods on the CollectionHandler
 
-Methods:
-- `list_models`
-- `find_model_by_name`
-- `find_notes`
-- `latest_notes`
-- `add_note`
-- `list_tags`
-- `list_decks`
-- `select_deck`
-- `create_dynamic_deck`
-- `empty_dynamic_deck`
-- `find_cards`
-- `latest_cards`
-- `reset_scheduler`
-- `extend_scheduler_limits`
-- `next_card`
-- `answer_card`
-- `suspend_cards`
-- `unsuspend_cards`
-- `cards_recent_ease`
-- `latest_revlog`
-- `stats_report`
-- `set_language`
+### list_models
+### find_model_by_name
+### find_notes
+### latest_notes
+### add_note
+### list_tags
+### list_decks
+### select_deck
+### create_dynamic_deck
+### empty_dynamic_deck
+### find_cards
+### latest_cards
+### reset_scheduler
+### extend_scheduler_limits
+### next_card
+### answer_card
+### suspend_cards
+### unsuspend_cards
+### cards_recent_ease
+### latest_revlog
+### stats_report
+### set_language
 
 ## Models
 
 TODO: document all the methods on the ModelHandler
 
-Methods:
-- `field_names`
+### field_names
 
 ## Notes
 
 TODO: document all the methods on the NoteHandler
 
-Methods:
-- `index`
-- `update`
-- `delete`
-- `add_tags`
-- `remove_tags`
+### index
+### update
+### delete
+### add_tags
+### remove_tags
 
 
 ## Decks
 
 TODO: document all the methods on the DeckHandler
 
-Methods:
-- `index`
-- `next_card`
-- `get_conf`
-- `set_update_conf`
+### index
+### next_card
+### get_conf
+### set_update_conf
 
 ## Cards
 
 TODO: document all the methods on the CardHandler
 
-Methods:
-- `index`
-- `add_tags`
-- `remove_tags`
-- `stats_report`
-- `latest_revlog`
+### index
+### add_tags
+### remove_tags
+### stats_report
+### latest_revlog
