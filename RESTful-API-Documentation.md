@@ -28,6 +28,30 @@ Replace [NAME] with the collection name and [METHOD] with a paricular method on 
 
 TODO: document all the methods on the CollectionHandler
 
+Methods:
+- `list_models`
+- `find_model_by_name`
+- `find_notes`
+- `latest_notes`
+- `add_note`
+- `list_tags`
+- `list_decks`
+- `select_deck`
+- `create_dynamic_deck`
+- `empty_dynamic_deck`
+- `find_cards`
+- `latest_cards`
+- `reset_scheduler`
+- `extend_scheduler_limits`
+- `next_card`
+- `answer_card`
+- `suspend_cards`
+- `unsuspend_cards`
+- `cards_recent_ease`
+- `latest_revlog`
+- `stats_report`
+- `set_language`
+
 ## Models
 
 TODO: document all the methods on the ModelHandler
