@@ -56,18 +56,38 @@ Methods:
 
 TODO: document all the methods on the ModelHandler
 
+Methods:
+- `field_names`
 
 ## Notes
 
 TODO: document all the methods on the NoteHandler
+
+Methods:
+- `index`
+- `update`
+- `delete`
+- `add_tags`
+- `remove_tags`
 
 
 ## Decks
 
 TODO: document all the methods on the DeckHandler
 
+Methods:
+- `index`
+- `next_card`
+- `get_conf`
+- `set_update_conf`
 
 ## Cards
 
 TODO: document all the methods on the CardHandler
 
+Methods:
+- `index`
+- `add_tags`
+- `remove_tags`
+- `stats_report`
+- `latest_revlog`
