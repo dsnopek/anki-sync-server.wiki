@@ -26,9 +26,12 @@ Replace [NAME] with the collection name and [METHOD] with a paricular method on 
 
 ## Collections
 ### list_models
+Returns a list of all models in a collection
+#### Response
 TODO
 
 ### find_model_by_name
+Returns a list of models that match the given name
 #### Request:
 ##### Required parameters:
 - `model` (string)
