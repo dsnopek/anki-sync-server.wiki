@@ -116,10 +116,28 @@ If a dynamic deck exists with the given name, clears that deck.
 None
 
 ### find_cards
-TODO
+Returns a set of cards that match the given query.
+#### Request
+##### Required parameters
+##### Optional parameters
+- `query`(string) - defaults to '' (TODO document query)
+- `order` (boolean) - defaults to `False`
+- `limit` (int) - defaults to 0
+- `offset` (int) - defaults to 0
+- `preload` (boolean) - defaults to `False`
+#### Response
+List of objects representing cards that were retrieved by the query
 
 ### latest_cards
-TODO
+Returns a list of cards ordered by last update date, with the most recently updated cards returned first.
+#### Request
+##### Required parameters
+##### Optional parameters
+- `updated_since` (date string)
+- `limit` (int) - defaults to 10
+- `preload` (boolean) - defaults to `False`
+#### Response
+List of objects representing cards that were retrieved by the query
 
 ### reset_scheduler
 TODO
