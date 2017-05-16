@@ -107,7 +107,13 @@ This will create a dynamic deck based on the given query. If a deck exists with 
 Returns an object representing the newly created dynamic deck.
 
 ### empty_dynamic_deck
-TODO
+If a dynamic deck exists with the given name, clears that deck.
+#### Request
+##### Required parameters
+##### Optional parameters
+- `name`(string) - defaults to "Custom Study Session"
+#### Response
+None
 
 ### find_cards
 TODO
