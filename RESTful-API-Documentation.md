@@ -274,9 +274,27 @@ Either `data` or `url` must be specified:
 ### field_names
 #### Request
 ##### Required parameters
-
+- `ids` (list)
+#### Response
+List of field names matching the model in `ids[1]`
 
 # NoteHandler
+A note is serialized with the following format:
+```json
+{
+	"id": "...",
+	"guid": "...",
+	"model": "...",
+	"mid": "...",
+	"mod": "...",
+	"scm": "...",
+	"tags": "...",
+	"string_tags": "...",
+	"fields": {},
+	"flags": "...",
+	"usn": "...",
+}
+```
 ### index
 TODO
 
