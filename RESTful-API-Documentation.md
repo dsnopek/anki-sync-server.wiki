@@ -1,5 +1,7 @@
 Unfortunately, there still isn't complete documentation on using the RESTful API. However, here is a super quick overview with information about how to gleen more information.
 
+Most methods have been documented to some degree, but there may still be mistakes or omissions.
+
 **Please edit this page and help improve it!**
 
 # Overview
