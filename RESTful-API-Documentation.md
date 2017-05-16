@@ -1,137 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Overview](#overview)
-- [CollectionHandler](#collectionhandler)
-  - [Models](#models)
-    - [list_models](#list_models)
-      - [Request](#request)
-      - [Response](#response)
-    - [find_model_by_name](#find_model_by_name)
-      - [Request](#request-1)
-        - [Required parameters](#required-parameters)
-  - [Notes](#notes)
-    - [find_notes](#find_notes)
-    - [latest_notes](#latest_notes)
-      - [Request](#request-2)
-        - [Optional parameters](#optional-parameters)
-    - [add_note](#add_note)
-      - [Request](#request-3)
-        - [Required parameters](#required-parameters-1)
-    - [list_tags](#list_tags)
-    - [list_models](#list_models-1)
-      - [Request](#request-4)
-      - [Response](#response-1)
-  - [Decks](#decks)
-    - [list_decks](#list_decks)
-      - [Request](#request-5)
-      - [Response](#response-2)
-    - [select_deck](#select_deck)
-      - [Request](#request-6)
-        - [Required parameters](#required-parameters-2)
-    - [create_dynamic_deck](#create_dynamic_deck)
-      - [Request](#request-7)
-        - [Optional parameters](#optional-parameters-1)
-    - [empty_dynamic_deck](#empty_dynamic_deck)
-      - [Request](#request-8)
-        - [Optional parameters](#optional-parameters-2)
-  - [Cards](#cards)
-    - [find_cards](#find_cards)
-      - [Request](#request-9)
-        - [Optional parameters](#optional-parameters-3)
-    - [latest_cards](#latest_cards)
-      - [Request](#request-10)
-        - [Optional parameters](#optional-parameters-4)
-  - [Scheduler](#scheduler)
-    - [reset_scheduler](#reset_scheduler)
-      - [Request](#request-11)
-        - [Required parameters](#required-parameters-3)
-    - [extend_scheduler_limits](#extend_scheduler_limits)
-      - [Request](#request-12)
-        - [Optional parameters](#optional-parameters-5)
-    - [next_card](#next_card)
-      - [Request](#request-13)
-        - [Required parameters](#required-parameters-4)
-    - [answer_card](#answer_card)
-      - [Request](#request-14)
-        - [Required parameters](#required-parameters-5)
-    - [suspend_cards](#suspend_cards)
-      - [Request](#request-15)
-        - [Required parameters](#required-parameters-6)
-    - [unsuspend_cards](#unsuspend_cards)
-      - [Request](#request-16)
-        - [Required parameters](#required-parameters-7)
-    - [cards_recent_ease](#cards_recent_ease)
-      - [Request](#request-17)
-        - [Optional parameters](#optional-parameters-6)
-    - [latest_revlog](#latest_revlog)
-      - [Request](#request-18)
-        - [Optional parameters](#optional-parameters-7)
-    - [stats_report](#stats_report)
-      - [Request](#request-19)
-        - [Optional parameters](#optional-parameters-8)
-  - [Global / Misc](#global--misc)
-    - [set_language](#set_language)
-      - [Request](#request-20)
-        - [Required parameters](#required-parameters-8)
-- [ImportExportHandler](#importexporthandler)
-    - [import_file](#import_file)
-      - [Request](#request-21)
-        - [Required parameters](#required-parameters-9)
-- [ModelHandler](#modelhandler)
-    - [field_names](#field_names)
-      - [Request](#request-22)
-      - [Response](#response-3)
-- [NoteHandler](#notehandler)
-    - [index](#index)
-      - [Request](#request-23)
-      - [Response](#response-4)
-    - [update](#update)
-      - [Request](#request-24)
-        - [Required parameters](#required-parameters-10)
-    - [delete](#delete)
-      - [Request](#request-25)
-      - [Response](#response-5)
-    - [add_tags](#add_tags)
-      - [Request](#request-26)
-        - [Required parameters](#required-parameters-11)
-    - [remove_tags](#remove_tags)
-      - [Request](#request-27)
-        - [Required parameters](#required-parameters-12)
-- [DeckHandler](#deckhandler)
-    - [index](#index-1)
-      - [Request](#request-28)
-      - [Response](#response-6)
-    - [next_card](#next_card-1)
-      - [Request](#request-29)
-      - [Response](#response-7)
-    - [get_conf](#get_conf)
-      - [Request](#request-30)
-      - [Response](#response-8)
-    - [set_update_conf](#set_update_conf)
-      - [Request](#request-31)
-      - [Response](#response-9)
-- [CardHandler](#cardhandler)
-    - [index](#index-2)
-      - [Request](#request-32)
-      - [Response](#response-10)
-    - [add_tags](#add_tags-1)
-      - [Request](#request-33)
-        - [Required parameters](#required-parameters-13)
-    - [remove_tags](#remove_tags-1)
-    - [remove_tags](#remove_tags-2)
-      - [Request](#request-34)
-        - [Required parameters](#required-parameters-14)
-    - [stats_report](#stats_report-1)
-      - [Request](#request-35)
-      - [Response](#response-11)
-    - [latest_revlog](#latest_revlog-1)
-      - [Request](#request-36)
-      - [Response](#response-12)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 Unfortunately, there still isn't complete documentation on using the RESTful API. However, here is a super quick overview with information about how to gleen more information.
 
 Most methods have been documented to some degree, but there may still be mistakes or omissions.
@@ -172,8 +38,8 @@ array of objects, each representing a model
 
 ### find_model_by_name
 Returns a model that matches the given name
-#### Request
-##### Required parameters
+#### Request:
+##### Required parameters:
 - `model` (string)
 #### Response
 object, representing a model. If no model is found with the given name, an empty response will be sent.
@@ -183,8 +49,8 @@ Information (in fields per the model) that can generate a card (based on a templ
 ### find_notes
 Finds a set of notes
 * [Anki source code for findNotes here](https://github.com/dae/anki/blob/master/anki/find.py#L53)
-#### Request
-##### Optional parameters
+#### Request:
+##### Optional parameters:
 - `query` (string) (omitting this will return an empty array)
 - `preload` (boolean)
 #### Response
@@ -192,8 +58,8 @@ array of objects, each representing a note.
 
 ### latest_notes
 TODO Description
-#### Request
-##### Optional parameters
+#### Request:
+##### Optional parameters:
 - `updated_since`(date)
 - `limit` (integer)
 - `preload` (boolean)
@@ -202,10 +68,10 @@ TODO
 
 ### add_note
 TODO Description
-#### Request
-##### Required parameters
+#### Request:
+##### Required parameters:
 - `model` (string)
-##### Optional parameters
+##### Optional parameters:
 - `fields` (object)
 - `tags` (string)
 #### Response
@@ -231,7 +97,7 @@ array of objects, each representing a deck
 ### select_deck
 Switches to a deck specified by the given ID number or name.
 #### Request
-##### Required parameters
+##### Required parameters:
 - `deck` (string or number)
 #### Response
 None
