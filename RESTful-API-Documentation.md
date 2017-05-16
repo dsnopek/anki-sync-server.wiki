@@ -241,11 +241,24 @@ List of objects:
 ```
 
 ### stats_report
-TODO
+Generates an HTML stats report based on user's performance
+#### Request
+##### Optional parameters
+- `width` (int) - defaults to 600
+- `height` (int) - defaults to 200
+- `reports` (list) - defaults to `['today', 'due', 'reps', 'interval', 'hourly', 'ease', 'card', 'footer']`
+- `include_css` (boolean) - defaults to `False`
+- `include_jquery` (boolean) - defaults to `False`
+- `include_flot` (boolean) - defaults to `False`
+#### Response
+HTML stats report
 
 ## Global / Misc
 ### set_language
-TODO
+Sets the language used by Anki.
+#### Request
+##### Required parameters
+- `code` (string)
 
 # ModelHandler
 ### field_names
