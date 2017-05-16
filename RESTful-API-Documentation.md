@@ -202,10 +202,40 @@ Unsuspends cards matching the given IDs.
 None
 
 ### cards_recent_ease
-TODO
+Returns the most recent ease for each card.
+#### Request
+##### Optional parameters
+- `ids` (list) - list of Card IDs. If omitted, will select all cards.
+#### Response
+List of objects: ```json
+{
+  "id": <long>,
+  "ease": <int>,
+  "timestamp": <int>
+}
+```
 
 ### latest_revlog
-TODO
+Returns recent entries from the revlog.
+#### Request
+##### Optional parameters
+- `updated_since` (date string)
+- `limit` (int) - defaults to 100
+#### Response
+List of objects: ```json
+{
+  "id": <long>,
+  "ease": <int>,
+  "timestamp": <int>,
+  "card_id": <int>,
+  "usn": ...,
+  "interval": ...,
+  "last_interval": ...,
+  "factor": ...,
+  "time": ...,
+  "type": ...
+}
+```
 
 ### stats_report
 TODO
