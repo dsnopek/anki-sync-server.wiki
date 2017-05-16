@@ -342,16 +342,31 @@ Note
 
 # DeckHandler
 ### index
-TODO
+Returns a deck matching the given ID or name in the URL.
+#### Request
+No required or optional parameters.
+#### Response
+Object representing a serialized deck
 
 ### next_card
-TODO
+Proceeds to the next card in the deck's collection, and returns that card. See [CollectionHandler.next_card](https://github.com/dsnopek/anki-sync-server/wiki/RESTful-API-Documentation#next_card).
+#### Request
+No required or optional parameters.
+#### Response
+Object representing a serialized card
 
 ### get_conf
-TODO
+#### Request
+No required or optional parameters.
+#### Response
+Deck configuration info
 
 ### set_update_conf
-TODO
+Clears the configuration info for the given deck, and replaces it with any data passed in via the request.
+#### Request
+Deck configuration object
+#### Response
+None
 
 # CardHandler
 ### index
