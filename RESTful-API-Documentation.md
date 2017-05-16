@@ -151,11 +151,12 @@ Resets schedule for the given deck. Returns an list of new, learning, and review
 ##### Required parameters
 - `deck` (string or int) - Deck ID or name
 #### Response
-array: ```json
+array:
+```json
 {
-  "new_cards": [...],
-  "learning_cards": [...],
-  "review_cards": [...]
+  "new_cards": "int",
+  "learning_cards": "int",
+  "review_cards": "int"
 }
 ```
 
@@ -207,11 +208,12 @@ Returns the most recent ease for each card.
 ##### Optional parameters
 - `ids` (list) - list of Card IDs. If omitted, will select all cards.
 #### Response
-List of objects: ```json
+List of objects:
+```json
 {
-  "id": <long>,
-  "ease": <int>,
-  "timestamp": <int>
+  "id": "long",
+  "ease": "int",
+  "timestamp": "int"
 }
 ```
 
@@ -222,18 +224,19 @@ Returns recent entries from the revlog.
 - `updated_since` (date string)
 - `limit` (int) - defaults to 100
 #### Response
-List of objects: ```json
+List of objects:
+```json
 {
-  "id": <long>,
-  "ease": <int>,
-  "timestamp": <int>,
-  "card_id": <int>,
-  "usn": ...,
-  "interval": ...,
-  "last_interval": ...,
-  "factor": ...,
-  "time": ...,
-  "type": ...
+  "id": "long",
+  "ease": "int",
+  "timestamp": "int",
+  "card_id": "int",
+  "usn": "...",
+  "interval": "...",
+  "last_interval": "...",
+  "factor": "...",
+  "time": "...",
+  "type": "..."
 }
 ```
 
