@@ -103,7 +103,6 @@ None
 ### create_dynamic_deck
 This will create a dynamic deck based on the given query. If a deck exists with the same name, the old deck will be cleared.
 #### Request
-##### Required parameters
 ##### Optional parameters
 - `name`(string) - defaults to "Custom Study Session"
 - `query` (string) - defaults to '' (TODO document query)
@@ -115,7 +114,6 @@ Returns an object representing the newly created dynamic deck.
 ### empty_dynamic_deck
 If a dynamic deck exists with the given name, clears that deck.
 #### Request
-##### Required parameters
 ##### Optional parameters
 - `name`(string) - defaults to "Custom Study Session"
 #### Response
@@ -126,7 +124,6 @@ A specific card in a deck with a history of review (generated from a note based 
 ### find_cards
 Returns a set of cards that match the given query.
 #### Request
-##### Required parameters
 ##### Optional parameters
 - `query`(string) - defaults to '' (TODO document query)
 - `order` (boolean) - defaults to `False`
@@ -139,7 +136,6 @@ List of objects representing cards that were retrieved by the query
 ### latest_cards
 Returns a list of cards ordered by last update date, with the most recently updated cards returned first.
 #### Request
-##### Required parameters
 ##### Optional parameters
 - `updated_since` (date string)
 - `limit` (int) - defaults to 10
@@ -150,13 +146,35 @@ List of objects representing cards that were retrieved by the query
 ## Scheduler
 Controls card review, ie. intervals, what cards are due, answering a card, etc.
 ### reset_scheduler
-TODO
+Resets schedule for the given deck. Returns an list of new, learning, and review cards.
+#### Request
+##### Required parameters
+- `deck` (string or int) - Deck ID or name
+#### Response
+array: ```json
+{
+  "new_cards": [...],
+  "learning_cards": [...],
+  "review_cards": [...]
+}
+```
 
 ### extend_scheduler_limits
-TODO
+Extend the scheduler's limits to allow a certain number of new and review cards.
+#### Request
+##### Optional parameters
+- `new_cards` (int) - defaults to 0
+- `review_cards` (int) - defaults to 0
+#### Response
+None
 
 ### next_card
-TODO
+Proceed to the next card in the deck. The timer for the card will be started.
+#### Request
+##### Required parameters
+- `deck` (string or int) - Deck ID or name
+#### Response
+object representing the next card in the deck
 
 ### answer_card
 TODO
