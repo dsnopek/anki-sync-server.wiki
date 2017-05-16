@@ -260,9 +260,21 @@ Sets the language used by Anki.
 ##### Required parameters
 - `code` (string)
 
+# ImportExportHandler
+Handler group for the 'collection' type, but it's not added by default.
+### import_file
+#### Request
+##### Required parameters
+- `filetype` (string)
+Either `data` or `url` must be specified:
+- `data` (blob) - If included, will import this data.
+- `url` (string) - If included, will download and import a file located at this URL.
+
 # ModelHandler
 ### field_names
-TODO
+#### Request
+##### Required parameters
+
 
 # NoteHandler
 ### index
