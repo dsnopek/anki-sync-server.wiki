@@ -272,43 +272,73 @@ Either `data` or `url` must be specified:
 
 # ModelHandler
 ### field_names
+Returns a list of field namesmatching the given model ID in the URL.
 #### Request
-##### Required parameters
-- `ids` (list)
+No required or optional parameters.
 #### Response
-List of field names matching the model in `ids[1]`
+List of field names
 
 # NoteHandler
 A note is serialized with the following format:
 ```json
 {
-	"id": "...",
-	"guid": "...",
-	"model": "...",
-	"mid": "...",
-	"mod": "...",
-	"scm": "...",
-	"tags": "...",
-	"string_tags": "...",
-	"fields": {},
-	"flags": "...",
-	"usn": "...",
+  "id": "...",
+  "guid": "...",
+  "model": "...",
+  "mid": "...",
+  "mod": "...",
+  "scm": "...",
+  "tags": "...",
+  "string_tags": "...",
+  "fields": {},
+  "flags": "...",
+  "usn": "...",
 }
 ```
 ### index
-TODO
+Returns a note matching the given ID in the URL.
+#### Request
+No required or optional parameters.
+#### Response
+Object representing a serialized note
 
 ### update
-TODO
+Updates the fields in a note matching the given ID in the URL.
+#### Request
+##### Required parameters
+- `fields` (object) - Keys are fields to update, values are the updated field values
+- `tags` (list) - updated list of tags for the note
+##### Optional parameters
+- `update_mod` (boolean) - defaults to `True`. If `False`, the note's last-modified date will not be updated.
+#### Response
+Note
 
 ### delete
-TODO
+Deletes a note matching the given ID in the URL.
+#### Request
+No required or optional parameters.
+#### Response
+None
 
 ### add_tags
-TODO
+Adds tags to a note matching the given ID in the URL.
+#### Request
+##### Required parameters
+- `tags` (list) - list of new tags for the note
+##### Optional parameters
+- `update_mod` (boolean) - defaults to `True`. If `False`, the note's last-modified date will not be updated.
+#### Response
+Note
 
 ### remove_tags
-TODO
+Removes tags from a note matching the given ID in the URL.
+#### Request
+##### Required parameters
+- `tags` (list) - list of tags to remove from the note
+##### Optional parameters
+- `update_mod` (boolean) - defaults to `True`. If `False`, the note's last-modified date will not be updated.
+#### Response
+Note
 
 # DeckHandler
 ### index
