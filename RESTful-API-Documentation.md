@@ -95,7 +95,16 @@ Switches to a deck specified by the given ID number or name.
 None
 
 ### create_dynamic_deck
-TODO
+This will create a dynamic deck based on the given query. If a deck exists with the same name, the old deck will be cleared.
+#### Request
+##### Required parameters
+##### Optional parameters
+- `name`(string) - defaults to "Custom Study Session"
+- `query` (string) - defaults to '' (TODO document query)
+- `count` (int) - default to 100
+- `mode` (string) - "random", "added", or "due". defaults to "random".
+#### Response
+Returns an object representing the newly created dynamic deck.
 
 ### empty_dynamic_deck
 TODO
