@@ -369,17 +369,78 @@ Deck configuration object
 None
 
 # CardHandler
+A card is serialized in the following format:
+```json
+{
+  "id": "...",
+  "isEmpty": "...",
+  "css": "...",
+  "question": "...",
+  "answer": "...",
+  "did": "...",
+  "due": "...",
+  "factor": "...",
+  "ivl": "...",
+  "lapses": "...",
+  "left": "...",
+  "mod": "...",
+  "nid": "...",
+  "odid": "...",
+  "odue": "...",
+  "ord": "...",
+  "queue": "...",
+  "reps": "...",
+  "type": "...",
+  "usn": "...",
+  "timerStarted": "..."
+}
+```
+Additionally, any of the fields `note`, `deck`, or `latest_revlog` may be present depending on the situation.
 ### index
-TODO
+Returns the card matching the given ID in the URL.
+#### Request
+No required or optional parameters.
+#### Response
+Object representing a serialized deck
 
 ### add_tags
-TODO
+Adds tags to the note for the card matching the given ID in the URL. See [NoteHandler.add_tags](https://github.com/dsnopek/anki-sync-server/wiki/RESTful-API-Documentation#add_tags).
+#### Request
+##### Required parameters
+- `tags` (list) - list of new tags for the note
+##### Optional parameters
+- `update_mod` (boolean) - defaults to `True`. If `False`, the note's last-modified date will not be updated.
+#### Response
+Note
 
 ### remove_tags
-TODO
+### remove_tags
+Removes tags from the note for the card matching the given ID in the URL. See [NoteHandler.remove_tags](https://github.com/dsnopek/anki-sync-server/wiki/RESTful-API-Documentation#remove_tags).
+#### Request
+##### Required parameters
+- `tags` (list) - list of tags to remove from the note
+##### Optional parameters
+- `update_mod` (boolean) - defaults to `True`. If `False`, the note's last-modified date will not be updated.
+#### Response
+Note
 
 ### stats_report
-TODO
+Returns a status report for the card matching the given ID in the URL.
+#### Request
+No required or optional parameters.
+#### Response
+Returns card stats (from Anki collection)
 
 ### latest_revlog
-TODO
+Returns the latest revision log for the card matching the ID in the URL.
+#### Request
+No required or optional parameters.
+#### Response
+Returns an object:
+```json
+{
+  "id": "...",
+  "ease": "...",
+  "timestamp": "..."
+}
+```
