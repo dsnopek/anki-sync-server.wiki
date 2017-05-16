@@ -177,13 +177,29 @@ Proceed to the next card in the deck. The timer for the card will be started.
 object representing the next card in the deck
 
 ### answer_card
-TODO
+**Note**: The scheduler must be set up before this route is called, or an error will occur and will not be displayed properly.
+#### Request
+##### Required parameters
+- `id` (long) - Card ID
+- `ease` (int)
+#### Response
+None
 
 ### suspend_cards
-TODO
+Suspends cards matching the given IDs.
+#### Request
+##### Required parameters
+- `ids` (list) - list of Card IDs
+#### Response
+None
 
 ### unsuspend_cards
-TODO
+Unsuspends cards matching the given IDs.
+#### Request
+##### Required parameters
+- `ids` (list) - list of Card IDs
+#### Response
+None
 
 ### cards_recent_ease
 TODO
