@@ -2,7 +2,7 @@ Unfortunately, there still isn't complete documentation on using the RESTful API
 
 **Please edit this page and help improve it!**
 
-## Overview
+# Overview
 
 All the code for the API and be found in this file:
 
@@ -24,7 +24,8 @@ Replace [NAME] with the collection name and [METHOD] with a paricular method on 
 
 ... will call the CollectionHandler.latest_notes() method in the rest_app.py file I linked above.
 
-## Collections
+# CollectionHandler
+## Models - Store fields definitions and templates for notes
 ### list_models
 Returns a list of all models in a collection
 #### Request
@@ -40,6 +41,7 @@ Returns a model that matches the given name
 #### Response
 object, representing a model. If no model is found with the given name, an empty response will be sent.
 
+## Notes - Information (in fields per the model) that can generate a card (based on a template from the model).
 ### find_notes
 Finds a set of notes
 * [Anki source code for findNotes here](https://github.com/dae/anki/blob/master/anki/find.py#L53)
@@ -79,6 +81,7 @@ No parameters.
 #### Response
 array of objects, each representing a model
 
+## Decks - Groups of cards
 ### list_decks
 Returns a list of all decks in the collection.
 #### Request
@@ -115,6 +118,7 @@ If a dynamic deck exists with the given name, clears that deck.
 #### Response
 None
 
+## Cards - A specific card in a deck with a history of review (generated from a note based on the template).
 ### find_cards
 Returns a set of cards that match the given query.
 #### Request
@@ -139,6 +143,7 @@ Returns a list of cards ordered by last update date, with the most recently upda
 #### Response
 List of objects representing cards that were retrieved by the query
 
+## Scheduler- Controls card review, ie. intervals, what cards are due, answering a card, etc.
 ### reset_scheduler
 TODO
 
@@ -166,14 +171,15 @@ TODO
 ### stats_report
 TODO
 
+## Global / Misc
 ### set_language
 TODO
 
-## Models
+# ModelHandler
 ### field_names
 TODO
 
-## Notes
+# NoteHandler
 ### index
 TODO
 
@@ -189,7 +195,7 @@ TODO
 ### remove_tags
 TODO
 
-## Decks
+# DeckHandler
 ### index
 TODO
 
@@ -202,7 +208,7 @@ TODO
 ### set_update_conf
 TODO
 
-## Cards
+# CardHandler
 ### index
 TODO
 
