@@ -146,7 +146,7 @@ Returns a list of cards ordered by last update date, with the most recently upda
 List of objects representing cards that were retrieved by the query
 
 ## Scheduler
-Controls card review, ie. intervals, what cards are due, answering a card, etc.
+Controls card review, ie. intervals, what cards are due, answering a card, etc. These routes are accessed as collection routes, e.g. `collection/{collectionName}/reset_scheduler`.
 ### reset_scheduler
 Resets schedule for the given deck. Returns an list of new, learning, and review cards.
 #### Request
