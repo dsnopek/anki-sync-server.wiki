@@ -51,7 +51,7 @@ Finds a set of notes
 * [Anki source code for findNotes here](https://github.com/dae/anki/blob/master/anki/find.py#L53)
 #### Request:
 ##### Optional parameters:
-- `query` (string) (omitting this will return an empty array)
+- `query` (string) (omitting this will return all notes)
 - `preload` (boolean)
 #### Response
 array of objects, each representing a note.
